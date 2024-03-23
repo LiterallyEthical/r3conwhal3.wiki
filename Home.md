@@ -8,5 +8,5 @@
 
 ## Table of Contents (ToC)
 - [Installation](https://github.com/LiterallyEthical/r3conwhal3/wiki/0x00%E2%80%90Installation)
-- [Usage](https://github.com/LiterallyEthical/r3conwhal3/wiki/0x01-Usage)
-- [Configuration File](https://github.com/LiterallyEthical/r3conwhal3/wiki/0x02-Configuration-File)
+- [Usage](https://github.com/LiterallyEthical/r3conwhal3/wiki/0x01%E2%80%90Usage)
+- [Configuration File](https://github.com/LiterallyEthical/r3conwhal3/wiki/0x02%E2%80%90Configuration-File)
