@@ -1,1 +1,1 @@
-## Installing r3conwhal3 ⚙️
+## 💿 Installing r3conwhal3 
