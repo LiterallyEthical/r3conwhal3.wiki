@@ -10,13 +10,6 @@
 | -p, --passive    | Perform passive subdomain enumeration process                     |
 | -h, --help       | Show help menu                                                    |
 
-<div align="center">
-
-|                                                   :exclamation: **Disclaimer**                                                    |
-| :-------------------------------------------------------------------------------------------------------------------------------: |
-| See the [**wiki**](https://github.com/LiterallyEthical/r3conwhal3/wiki) for running the **r3conwhal3** with custom configuration. |
-
-</div>
 
 ## Example Usage
 
