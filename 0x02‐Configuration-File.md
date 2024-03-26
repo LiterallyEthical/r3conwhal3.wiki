@@ -16,6 +16,8 @@ __** :warning: Warning: a wrong change here can break the output, so be careful 
 
 | OPTION | Default | Description |
 |------------|-------------|--|
+| SUBFINDER_NUM_OF_THREADS | 100 | Max Go routines |
+| AMASS_TIMEOUT | 1 | Number of minutes to let enumeration run before quitting
 | SUBKILL3R_WORKER_COUNT | 1000 | Max Go routines |
 | SUBKILL3R_SERVER_ADDR | 8.8.8.8:53 | Default DNS server |
 | SUBKILL3R_WORDLIST | embedded | Wordlist that contains subdomain prefixes |
