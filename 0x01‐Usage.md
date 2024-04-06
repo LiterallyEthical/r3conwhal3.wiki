@@ -24,3 +24,16 @@ r3conwhal3 -d <domain-name>
 ```
 r3conwhal3  -d <domain> [-c <path-to-config-dir>] [-outDir <path-to-out-dir>]
 ```
+
+
+### Running passive scan
+
+```
+r3conwhal3  -p -d <domain>
+```
+
+### Running active scan
+
+```
+r3conwhal3  -a -d <domain>
+```
