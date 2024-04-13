@@ -4,7 +4,7 @@
 - You can find the default configuration file on [here](https://github.com/LiterallyEthical/r3conwhal3/blob/main/cmd/r3conwhal3/docs/config.env).
 - It is possible to set various scanning modes, tool options, personalized wordlists etc. The following explains what each of the options is for:
 
-## Main Settings
+## General Settings
 Values affecting the general workflow of the tool no matter what mode is using  
 __** :warning: Warning: a wrong change here can break the output, so be careful :warning: **__
 
@@ -36,3 +36,14 @@ __** :warning: Warning: a wrong change here can break the output, so be careful 
 | GOTATOR_MINDUP | false | Flag to minimize duplicates |
 | GOTATOR_ADV | false | Advanced option. Generate permutations words with subdomains and words with -. And joins permutation word in the back (depth 1). |
 | GOTATOR_MD | false | Extract domains and subdomains from subdomains found in 'sub' list |
+
+## WebOps Module
+
+| OPTION | Default | Description |
+|------------|-------------|--|
+| GOWITNESS_TIMEOUT | 10 | Preflight check timeout | 
+| GOWITNESS_RESOLUTION_X | 1440 | Screenshot resolution x  |
+| GOWITNESS_RESOLUTION_Y | 900 | Screenshot resolution x  | 
+| GOWITNESS_NUM_OF_THREADS | 4 | Max Go routines |
+| GOWITNESS_FULLPAGE | false | Take fullpage screenshots |
+
