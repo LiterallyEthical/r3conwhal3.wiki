@@ -12,10 +12,15 @@ __** :warning: Warning: a wrong change here can break the output, so be careful 
 |------------|-------------|--|
 | OUT_DIR | "$HOME/r3conwhal3/results" | Directory to keep all output files |
 
+
+
 ## Passive Enum Module
 
 | OPTION | Default | Description |
 |------------|-------------|--|
+| ENABLE_ASSETFINDER | true | Activate [assetfinder](https://github.com/tomnomnom/assetfinder) in passive recon chain |
+| ENABLE_AMASS | true | Activate [amass](https://github.com/owasp-amass/amass) in passive recon chain |
+| ENABLE_SUBKILL3R | true | Activate [subkill3r](https://github.com/LiterallyEthical/r3conwhal3/blob/main/pkg/subkill3r/subkill3r.go) in passive recon chain |
 | SUBFINDER_NUM_OF_THREADS | 100 | Max Go routines |
 | AMASS_TIMEOUT | 1 | Number of minutes to let enumeration run before quitting
 | SUBKILL3R_WORKER_COUNT | 1000 | Max Go routines |
