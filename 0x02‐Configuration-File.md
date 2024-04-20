@@ -51,4 +51,15 @@ __** :warning: Warning: a wrong change here can break the output, so be careful 
 | GOWITNESS_RESOLUTION_Y | 900 | Screenshot resolution x  | 
 | GOWITNESS_NUM_OF_THREADS | 4 | Max Go routines |
 | GOWITNESS_FULLPAGE | false | Take fullpage screenshots |
-
+| GOWITNESS_SCREENSHOT_FILTER | 2XX,3XX,4XX,5XX | http response codes to screenshot |
+| FFUF_NUM_OF_THREADS | 40 | Max Go routines |
+| FFUF_MAXTIME | 600 | Maximum running time in seconds for entire process | 
+| FFUF_RATE | 0 | Rate of requests per second | 
+| FFUF_TIMEOUT | 10 | HTTP request timeout in seconds |
+| FFUF_WORDLIST | embedded | Wordlist file path | 
+| FFUF_MATCH_HTTP_CODE | 200-299,301,302,307,401,403,405,500 | Match HTTP status codes, or "all" for everything | 
+| FFUF_FILTER_RESPONSE | 0 | Filter HTTP response size | 
+| FFUF_OUTPUT_FORMAT | json | Output file format | 
+| FFUF_OUTPUT | ffuf_out | Output file name | 
+| FFUF_SF | false | Stop when > 95% of responses return 403 Forbidden | 
+| FFUF_SE | false | Stop on spurious errors | 
