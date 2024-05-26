@@ -1,15 +1,22 @@
-# Options
+## Usage
 
-| Flag             | Description                                                       |
-| :--------------- | :---------------------------------------------------------------- |
-| -A, --all        | Perform all passive & active recon process                        |
-| -a, --active     | Perform active recon process (DNS bruteforce & DNS permutation)   |
-| -c, --config-dir | Path to directory which config.env exists (default "embedded")    |
-| -d, --domain     | Target domain to enumerate                                        |
-| -o, --out-dir    | Directory to keep all output (default "$HOME/r3conwhal3/results") |
-| -p, --passive    | Perform passive subdomain enumeration process                     |
-| -w, --webops     | Perform web operations such as webscreenshoting, directory fuzzing etc. |
-| -h, --help       | Show help menu                                                    |
+```
+r3conwhal3 [run] [galery] options
+```
+
+### Options
+
+| subcommand   | Flag             | Description                                                       |
+| :----------- | :--------------- | :---------------------------------------------------------------- |
+| run          | -A, --all        | Perform all passive & active recon process                        |
+| run          | -a, --active     | Perform active recon process (DNS bruteforce & DNS permutation)   |
+| run          | -c, --config-dir | Path to directory which config.env exists (default "embedded")    |
+| run          | -d, --domain     | Target domain to enumerate                                        |
+| run          | -o, --out-dir    | Directory to keep all output (default "$HOME/r3conwhal3/results") |
+| run          | -p, --passive    | Perform passive subdomain enumeration process                     |
+| run          | -w, --webops     | Perform web operations                                            |
+| galery       | -p, --path       | Path to screenshots directory                                     |
+| run & galery | -h, --help       | Show help menu                                                    |
 
 
 ## Example Usage
@@ -17,37 +24,47 @@
 ### Running the scan with default options
 
 ```
-r3conwhal3 -d <domain-name>
+r3conwhal3 run -d <domain-name>
 ```
 
 ### Running the scan with custom options
 
 ```
-r3conwhal3  -d <domain> [-c <path-to-config-dir>] [-outDir <path-to-out-dir>]
+r3conwhal3 run  -d <domain> [-c <path-to-config-dir>] [-outDir <path-to-out-dir>]
 ```
 
 
 ### Running only passive scan
 
 ```
-r3conwhal3  -p -d <domain>
+r3conwhal3 run  -p -d <domain>
 ```
 
 ### Running only active scan
 
 ```
-r3conwhal3  -a -d <domain>
+r3conwhal3 run  -a -d <domain>
 ```
 
 ### Running passive scan & web_ops 
 
 ```
-r3conwhal3  -pw -d <domain>
+r3conwhal3 run  -pw -d <domain>
 ```
 
 ### Running active scan & web_ops 
 
 ```
-r3conwhal3  -aw -d <domain>
+r3conwhal3 run  -aw -d <domain>
 ```
 
+### Starting r3conwhal3 web galery for inspecting previous scan results
+
+```
+r3conwhal3 galery -p <path-to-screenshot-directory>
+```
+<div align="center">
+  
+| :exclamation:  **Disclaimer**  |
+|:-------------------:|
+| You can find previously gathered screenshots on **$OUTDIR/domain-timestamp/screenshots(defaultOUTDIR:"$HOME/user/r3conwhal3/results")**. |
