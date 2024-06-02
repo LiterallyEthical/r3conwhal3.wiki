@@ -19,7 +19,7 @@ r3conwhal3 [run] [galery] options
 | run & galery | -h, --help       | Show help menu                                                    |
 
 
-## Example Usage
+## Running localy
 
 ### Running the scan with default options
 
@@ -68,3 +68,15 @@ r3conwhal3 galery -p <path-to-screenshot-directory>
 | :exclamation:  **Disclaimer**  |
 |:-------------------:|
 | You can find previously gathered screenshots on **$OUTDIR/domain-timestamp/screenshots(defaultOUTDIR:"$HOME/user/r3conwhal3/results")**. |
+</div>
+
+## Running The Docker Container 🐳
+
+- Run the container
+
+```
+docker run -it -v </path/to/folder>:/app/results -p 8080:8080 --rm literallyethical/r3conwhal3 run -d <target-domain>  -o /app/results
+```
+
+- Specify the **OutputFolder** to saving results for later and choose a **target domain** to enumerate. For detail information, please refer to the [Docker](https://hub.docker.com/r/literallyethical/r3conwhal3) documentation.
+
