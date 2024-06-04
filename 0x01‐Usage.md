@@ -15,13 +15,14 @@ r3conwhal3 [run] [galery] options
 | run          | -o, --out-dir    | Directory to keep all output (default "$HOME/r3conwhal3/results") |
 | run          | -p, --passive    | Perform passive subdomain enumeration process                     |
 | run          | -w, --webops     | Perform web operations                                            |
+| run	       | -v, --vulnscan   | Perform vulnerability scanning                                    | 
 | galery       | -p, --path       | Path to screenshots directory                                     |
 | run & galery | -h, --help       | Show help menu                                                    |
 
 
 ## Running localy
 
-### Running the scan with default options
+### Running the scan with default(ALL) options
 
 ```
 r3conwhal3 run -d <domain-name>
@@ -58,6 +59,18 @@ r3conwhal3 run  -pw -d <domain>
 r3conwhal3 run  -aw -d <domain>
 ```
 
+### Running passive scan & vuln_scan 
+
+```
+r3conwhal3 run  -pv -d <domain>
+```
+
+### Running active scan & vuln_scan 
+
+```
+r3conwhal3 run  -av -d <domain>
+```
+
 ### Starting r3conwhal3 web galery for inspecting previous scan results
 
 ```
@@ -67,7 +80,7 @@ r3conwhal3 galery -p <path-to-screenshot-directory>
   
 | :exclamation:  **Disclaimer**  |
 |:-------------------:|
-| You can find previously gathered screenshots on **$OUTDIR/domain-timestamp/screenshots(defaultOUTDIR:"$HOME/user/r3conwhal3/results")**. |
+| You can find previously gathered screenshots on **$OUTDIR/<domain-timestamp>/screenshots(defaultOUTDIR:"$HOME/user/r3conwhal3/results")**. |
 </div>
 
 ## Running The Docker Container 🐳
