@@ -20,7 +20,7 @@ r3conwhal3 [run] [galery] options
 | run & galery | -h, --help       | Show help menu                                                    |
 
 
-## Running localy
+## Running locally
 
 ### Running the scan with default(ALL) options
 
